@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 9
+names: ['Bebida', 'Complemento', 'Contorno', 'Ensalada', 'Ensalada-sopa', 'Frutas', 'Plato-principal', 'Postre', 'pan']
+
+roboflow:
+  workspace: davisxt
+  project: area-exacta
+  version: 7
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/davisxt/area-exacta/dataset/7

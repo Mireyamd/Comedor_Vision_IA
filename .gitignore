@@ -1,21 +1,22 @@
-# Entorno virtual
 .venv/
 venv/
 env/
 
-# Python
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
 
-# YOLO / Ultralytics
 runs/
 resultados/
 
-# VS Code
-.vscode/
+modelos/
+dataset/
+dataset_v2/
 
-# Sistema
+*.pt
+!waste_segmenter/models/
+!waste_segmenter/models/merma_v2/
+!waste_segmenter/models/merma_v2/best.pt
+
+.vscode/
 .DS_Store
 Thumbs.db
